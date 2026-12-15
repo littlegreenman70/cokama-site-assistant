@@ -7,9 +7,9 @@
 
 namespace Cokama\SiteAssistant\Tests\Unit;
 
-use Cokama\SiteAssistant\Core\Checks\Security\LoginProtectionCheck;
-use Cokama\SiteAssistant\Core\Checks\Security\SecurityKeysCheck;
-use Cokama\SiteAssistant\Core\Checks\Security\Support\PhpEol;
+use Cokama\SiteAssistant\Vendor\Cokama\SiteAssistant\Core\Checks\Security\LoginProtectionCheck;
+use Cokama\SiteAssistant\Vendor\Cokama\SiteAssistant\Core\Checks\Security\SecurityKeysCheck;
+use Cokama\SiteAssistant\Vendor\Cokama\SiteAssistant\Core\Checks\Security\Support\PhpEol;
 
 final class SecurityChecksTest extends UnitTestCase {
 

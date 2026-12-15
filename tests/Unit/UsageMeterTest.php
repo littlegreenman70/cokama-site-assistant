@@ -7,7 +7,7 @@
 
 namespace Cokama\SiteAssistant\Tests\Unit;
 
-use Cokama\SiteAssistant\Core\Ai\UsageMeter;
+use Cokama\SiteAssistant\Vendor\Cokama\SiteAssistant\Core\Ai\UsageMeter;
 
 final class UsageMeterTest extends UnitTestCase {
 

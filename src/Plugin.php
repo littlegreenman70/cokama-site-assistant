@@ -8,8 +8,8 @@
 namespace Cokama\SiteAssistant;
 
 use Cokama\SiteAssistant\Admin\Admin;
-use Cokama\SiteAssistant\Core\Storage\Log;
-use Cokama\SiteAssistant\Core\Storage\Reports;
+use Cokama\SiteAssistant\Vendor\Cokama\SiteAssistant\Core\Storage\Log;
+use Cokama\SiteAssistant\Vendor\Cokama\SiteAssistant\Core\Storage\Reports;
 use Cokama\SiteAssistant\Support\Config;
 use Cokama\SiteAssistant\Vendor\Cokama\Core\Core;
 

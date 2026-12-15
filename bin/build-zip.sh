@@ -67,6 +67,21 @@ find "${STAGE}/vendor-prefixed" -name '.php-cs-fixer*' -delete
 find "${STAGE}/vendor-prefixed" -name 'phpstan*' -delete
 find "${STAGE}/vendor-prefixed" -name 'psalm*' -delete
 
+# The free plugin ships only the security part of the shared engine.
+CORE_SRC="${STAGE}/vendor-prefixed/cokama/site-assistant-core/src"
+if [[ ! -f "${CORE_SRC}/Runner.php" ]]; then
+	echo "The shared Site Assistant engine is missing from vendor-prefixed/. Run composer install first." >&2
+	exit 1
+fi
+while IFS= read -r line; do
+	[[ -z "${line}" || "${line}" == \#* ]] && continue
+	rm -rf "${CORE_SRC:?}/${line}"
+done < "${ROOT}/bin/free-core-excludes.txt"
+if grep -RIlE '\\(Chat|Proposals|Abilities|Seo)\\|PromptExecutor|BatchRunner' "${STAGE}/vendor-prefixed/cokama/site-assistant-core" >&2; then
+	echo "Pro-only engine code is still referenced in the free zip." >&2
+	exit 1
+fi
+
 php "${ROOT}/bin/check-prefixed-namespace.php" "${STAGE}/vendor-prefixed" 'Cokama\SiteAssistant\Vendor' 'Cokama_SiteAssistant_Vendor_' >&2
 
 rm -f "${OUT}"

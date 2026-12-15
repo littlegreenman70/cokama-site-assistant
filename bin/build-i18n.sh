@@ -24,7 +24,7 @@ MERGE_ARGS=()
 wp i18n make-pot . "${POT}" \
 	--domain="${DOMAIN}" \
 	--skip-audit \
-	--exclude="tests,docs,bin,node_modules,languages,.github,test-results" \
+	--exclude="tests,docs,bin,node_modules,languages,.github,test-results,vendor-prefixed/cokama/site-assistant-core/src/Abilities,vendor-prefixed/cokama/site-assistant-core/src/Chat,vendor-prefixed/cokama/site-assistant-core/src/Proposals,vendor-prefixed/cokama/site-assistant-core/src/Seo,vendor-prefixed/cokama/site-assistant-core/src/Prompts/BatchRunner.php,vendor-prefixed/cokama/site-assistant-core/src/Prompts/Library.php,vendor-prefixed/cokama/site-assistant-core/src/Prompts/PromptExecutor.php,vendor-prefixed/cokama/site-assistant-core/src/Checks/Accessibility,vendor-prefixed/cokama/site-assistant-core/src/Checks/Health,vendor-prefixed/cokama/site-assistant-core/src/Checks/Links" \
 	--no-color 
 
 for LOC in "${LOCALES[@]}"; do

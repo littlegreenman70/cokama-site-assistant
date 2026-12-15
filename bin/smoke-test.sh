@@ -136,9 +136,9 @@ RUN_OUTPUT="$(wp_cli eval --allow-root '
 	$user_id = 1;
 	wp_set_current_user( $user_id );
 	$config = \Cokama\SiteAssistant\Support\Config::core();
-	\Cokama\SiteAssistant\Core\Disclaimer::accept( $user_id, $config );
+	\Cokama\SiteAssistant\Vendor\Cokama\SiteAssistant\Core\Disclaimer::accept( $user_id, $config );
 	foreach ( array( "malware", "security", "updates" ) as $prompt ) {
-		$runner = new \Cokama\SiteAssistant\Core\Runner( $config );
+		$runner = new \Cokama\SiteAssistant\Vendor\Cokama\SiteAssistant\Core\Runner( $config );
 		$report = $runner->run( $prompt, $user_id );
 		if ( is_wp_error( $report ) ) {
 			fwrite( STDERR, "FAIL: " . $prompt . ": " . $report->get_error_message() . "\n" );

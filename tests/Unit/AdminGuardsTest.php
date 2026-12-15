@@ -213,4 +213,47 @@ final class AdminGuardsTest extends UnitTestCase {
 		$this->assertSame( 403, $caught->status );
 		$this->assertSame( 'unknown_prompt', $caught->payload['code'] );
 	}
+
+	public function test_free_steps_aside_when_pro_is_active() {
+		Functions\when( 'apply_filters' )->alias(
+			static function ( $hook, $value ) {
+				return 'cokama_sai_pro_active' === $hook ? true : $value;
+			}
+		);
+		Functions\when( 'current_user_can' )->justReturn( true );
+		Functions\when( 'esc_url' )->returnArg( 1 );
+		$this->assertTrue( Admin::pro_active() );
+
+		$registered = array();
+		Functions\when( 'add_submenu_page' )->alias(
+			static function ( $parent ) use ( &$registered ) {
+				$registered[] = $parent;
+				return 'hook';
+			}
+		);
+		$this->admin->menu();
+		$this->assertSame( array( '' ), $registered, 'With Pro active the free page is registered hidden, outside any menu.' );
+
+		ob_start();
+		$this->admin->render_step_aside();
+		$html = (string) ob_get_clean();
+		$this->assertStringContainsString( 'Cokama Site Assistant Pro is active and includes everything here.', $html );
+		$this->assertStringContainsString( 'page=cokama-site-assistant-pro', $html );
+		$this->assertStringNotContainsString( 'cokama-sai-run', $html );
+	}
+
+	public function test_free_is_not_hidden_without_pro() {
+		Functions\when( 'apply_filters' )->alias(
+			static function ( $hook, $value ) {
+				return $value;
+			}
+		);
+		$this->assertSame( defined( 'COKAMA_SAP_VERSION' ), Admin::pro_active() );
+	}
+
+	public function test_free_config_enables_only_security() {
+		$config = \Cokama\SiteAssistant\Support\Config::core();
+		$this->assertSame( array( 'security' ), $config->features() );
+		$this->assertSame( array( 'malware', 'security', 'updates' ), array_keys( \Cokama\SiteAssistant\Vendor\Cokama\SiteAssistant\Core\Prompts\Catalog::all( $config ) ) );
+	}
 }

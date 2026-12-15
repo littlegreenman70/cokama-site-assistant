@@ -9,7 +9,7 @@ namespace Cokama\SiteAssistant\Tests\Unit;
 
 use Brain\Monkey;
 use Brain\Monkey\Functions;
-use Cokama\SiteAssistant\Core\Config;
+use Cokama\SiteAssistant\Vendor\Cokama\SiteAssistant\Core\Config;
 use PHPUnit\Framework\TestCase;
 
 abstract class UnitTestCase extends TestCase {

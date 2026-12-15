@@ -7,8 +7,8 @@
 
 namespace Cokama\SiteAssistant\Tests\Unit;
 
-use Cokama\SiteAssistant\Core\Ai\PromptPayload;
-use Cokama\SiteAssistant\Core\Finding;
+use Cokama\SiteAssistant\Vendor\Cokama\SiteAssistant\Core\Ai\PromptPayload;
+use Cokama\SiteAssistant\Vendor\Cokama\SiteAssistant\Core\Finding;
 
 final class PromptPayloadTest extends UnitTestCase {
 

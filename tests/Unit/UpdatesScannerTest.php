@@ -8,7 +8,7 @@
 namespace Cokama\SiteAssistant\Tests\Unit;
 
 use Brain\Monkey\Functions;
-use Cokama\SiteAssistant\Core\Checks\Updates\UpdatesScanner;
+use Cokama\SiteAssistant\Vendor\Cokama\SiteAssistant\Core\Checks\Updates\UpdatesScanner;
 
 final class UpdatesScannerTest extends UnitTestCase {
 

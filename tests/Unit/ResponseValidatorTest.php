@@ -7,9 +7,9 @@
 
 namespace Cokama\SiteAssistant\Tests\Unit;
 
-use Cokama\SiteAssistant\Core\Ai\ResponseValidator;
-use Cokama\SiteAssistant\Core\Finding;
-use Cokama\SiteAssistant\Core\Reports\ReportBuilder;
+use Cokama\SiteAssistant\Vendor\Cokama\SiteAssistant\Core\Ai\ResponseValidator;
+use Cokama\SiteAssistant\Vendor\Cokama\SiteAssistant\Core\Finding;
+use Cokama\SiteAssistant\Vendor\Cokama\SiteAssistant\Core\Reports\ReportBuilder;
 
 final class ResponseValidatorTest extends UnitTestCase {
 

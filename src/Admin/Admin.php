@@ -7,15 +7,15 @@
 
 namespace Cokama\SiteAssistant\Admin;
 
-use Cokama\SiteAssistant\Core\Ai\ProviderStatus;
-use Cokama\SiteAssistant\Core\Ai\UsageMeter;
-use Cokama\SiteAssistant\Core\Config as CoreConfig;
-use Cokama\SiteAssistant\Core\Disclaimer;
-use Cokama\SiteAssistant\Core\Prompts\Catalog;
-use Cokama\SiteAssistant\Core\Runner;
-use Cokama\SiteAssistant\Core\Settings;
-use Cokama\SiteAssistant\Core\Storage\Log;
-use Cokama\SiteAssistant\Core\Storage\Reports;
+use Cokama\SiteAssistant\Vendor\Cokama\SiteAssistant\Core\Ai\ProviderStatus;
+use Cokama\SiteAssistant\Vendor\Cokama\SiteAssistant\Core\Ai\UsageMeter;
+use Cokama\SiteAssistant\Vendor\Cokama\SiteAssistant\Core\Config as CoreConfig;
+use Cokama\SiteAssistant\Vendor\Cokama\SiteAssistant\Core\Disclaimer;
+use Cokama\SiteAssistant\Vendor\Cokama\SiteAssistant\Core\Prompts\Catalog;
+use Cokama\SiteAssistant\Vendor\Cokama\SiteAssistant\Core\Runner;
+use Cokama\SiteAssistant\Vendor\Cokama\SiteAssistant\Core\Settings;
+use Cokama\SiteAssistant\Vendor\Cokama\SiteAssistant\Core\Storage\Log;
+use Cokama\SiteAssistant\Vendor\Cokama\SiteAssistant\Core\Storage\Reports;
 use Cokama\SiteAssistant\Support\Config;
 use Cokama\SiteAssistant\Vendor\Cokama\Core\Core;
 
@@ -68,12 +68,54 @@ final class Admin {
 	 * @return void
 	 */
 	public function menu() {
+		if ( self::pro_active() ) {
+			// Pro includes everything here: keep the old address working, but out of the menu.
+			add_submenu_page(
+				'',
+				__( 'Cokama Site Assistant', 'cokama-site-assistant' ),
+				__( 'Site Assistant', 'cokama-site-assistant' ),
+				Config::capability(),
+				COKAMA_SAI_SLUG,
+				array( $this, 'render_step_aside' )
+			);
+			return;
+		}
 		$this->core->menu()->add_submenu(
 			__( 'Cokama Site Assistant', 'cokama-site-assistant' ),
 			__( 'Site Assistant', 'cokama-site-assistant' ),
 			COKAMA_SAI_SLUG,
 			array( $this, 'render' )
 		);
+	}
+
+	/**
+	 * Whether Cokama Site Assistant Pro is active (it includes everything in the free plugin).
+	 *
+	 * @return bool
+	 */
+	public static function pro_active() {
+		/**
+		 * Filter whether the free plugin should step aside for Pro.
+		 *
+		 * @param bool $active Whether Pro is active.
+		 */
+		return (bool) apply_filters( 'cokama_sai_pro_active', defined( 'COKAMA_SAP_VERSION' ) );
+	}
+
+	/**
+	 * The only screen left when Pro is active.
+	 *
+	 * @return void
+	 */
+	public function render_step_aside() {
+		if ( ! current_user_can( Config::capability() ) ) {
+			wp_die( esc_html__( 'You are not allowed to use the Site Assistant on this site.', 'cokama-site-assistant' ) );
+		}
+		echo '<div class="wrap cokama-sai-step-aside">';
+		echo '<h1>' . esc_html__( 'Cokama Site Assistant', 'cokama-site-assistant' ) . '</h1>';
+		echo '<p>' . esc_html__( 'Cokama Site Assistant Pro is active and includes everything here.', 'cokama-site-assistant' ) . '</p>';
+		echo '<p><a class="button button-primary" href="' . esc_url( admin_url( 'admin.php?page=cokama-site-assistant-pro' ) ) . '">' . esc_html__( 'Open Site Assistant Pro', 'cokama-site-assistant' ) . '</a></p>';
+		echo '</div>';
 	}
 
 	/**

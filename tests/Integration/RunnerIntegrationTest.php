@@ -7,13 +7,13 @@
 
 namespace Cokama\SiteAssistant\Tests\Integration;
 
-use Cokama\SiteAssistant\Core\Ai\FakeAiGateway;
-use Cokama\SiteAssistant\Core\Ai\UsageMeter;
-use Cokama\SiteAssistant\Core\Disclaimer;
-use Cokama\SiteAssistant\Core\Runner;
-use Cokama\SiteAssistant\Core\Settings;
-use Cokama\SiteAssistant\Core\Storage\Log;
-use Cokama\SiteAssistant\Core\Storage\Reports;
+use Cokama\SiteAssistant\Vendor\Cokama\SiteAssistant\Core\Ai\FakeAiGateway;
+use Cokama\SiteAssistant\Vendor\Cokama\SiteAssistant\Core\Ai\UsageMeter;
+use Cokama\SiteAssistant\Vendor\Cokama\SiteAssistant\Core\Disclaimer;
+use Cokama\SiteAssistant\Vendor\Cokama\SiteAssistant\Core\Runner;
+use Cokama\SiteAssistant\Vendor\Cokama\SiteAssistant\Core\Settings;
+use Cokama\SiteAssistant\Vendor\Cokama\SiteAssistant\Core\Storage\Log;
+use Cokama\SiteAssistant\Vendor\Cokama\SiteAssistant\Core\Storage\Reports;
 use Cokama\SiteAssistant\Plugin;
 use Cokama\SiteAssistant\Support\Config;
 

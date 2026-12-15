@@ -7,8 +7,8 @@
 
 namespace Cokama\SiteAssistant\Tests\Unit;
 
-use Cokama\SiteAssistant\Core\Runner;
-use Cokama\SiteAssistant\Core\Settings;
+use Cokama\SiteAssistant\Vendor\Cokama\SiteAssistant\Core\Runner;
+use Cokama\SiteAssistant\Vendor\Cokama\SiteAssistant\Core\Settings;
 
 final class SettingsTest extends UnitTestCase {
 

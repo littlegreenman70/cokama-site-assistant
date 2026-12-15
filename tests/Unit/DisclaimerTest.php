@@ -7,8 +7,8 @@
 
 namespace Cokama\SiteAssistant\Tests\Unit;
 
-use Cokama\SiteAssistant\Core\Disclaimer;
-use Cokama\SiteAssistant\Core\Runner;
+use Cokama\SiteAssistant\Vendor\Cokama\SiteAssistant\Core\Disclaimer;
+use Cokama\SiteAssistant\Vendor\Cokama\SiteAssistant\Core\Runner;
 
 final class DisclaimerTest extends UnitTestCase {
 

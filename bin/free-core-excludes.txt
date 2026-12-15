@@ -1,0 +1,13 @@
+# Pro-only parts of cokama/site-assistant-core. bin/build-zip.sh leaves them out of the
+# free zip, and tests/Unit/ReadOnlyGrepTest.php checks everything that stays in.
+# Paths are relative to vendor-prefixed/cokama/site-assistant-core/src/.
+Abilities/
+Chat/
+Proposals/
+Seo/
+Prompts/BatchRunner.php
+Prompts/Library.php
+Prompts/PromptExecutor.php
+Checks/Accessibility/
+Checks/Health/
+Checks/Links/

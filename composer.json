@@ -11,7 +11,8 @@
 	],
 	"require": {
 		"php": ">=7.4",
-		"cokama/tools-core": "^1.3"
+		"cokama/tools-core": "^1.3",
+		"cokama/site-assistant-core": "dev-feature/sa-02-pro"
 	},
 	"require-dev": {
 		"brianhenryie/strauss": "^0.32",
@@ -28,6 +29,10 @@
 		{
 			"type": "vcs",
 			"url": "https://github.com/littlegreenman70/cokama-tools-core"
+		},
+		{
+			"type": "vcs",
+			"url": "https://github.com/littlegreenman70/cokama-site-assistant-core"
 		}
 	],
 	"autoload": {
@@ -47,9 +52,18 @@
 			"classmap_prefix": "Cokama_SiteAssistant_",
 			"constant_prefix": "COKAMA_SAI_",
 			"packages": [
-				"cokama/tools-core"
+				"cokama/tools-core",
+				"cokama/site-assistant-core"
 			],
-			"delete_vendor_packages": false
+			"delete_vendor_packages": false,
+			"exclude_from_copy": {
+				"file_patterns": [
+					"#(?:^|/)vendor/#",
+					"#(?:^|/)tests/#",
+					"#(?:^|/)\\.github/#",
+					"#(?:^|/)bin/#"
+				]
+			}
 		}
 	},
 	"scripts": {
@@ -79,6 +93,9 @@
 		"allow-plugins": {
 			"dealerdirect/phpcodesniffer-composer-installer": true,
 			"brianhenryie/strauss": true
+		},
+		"platform": {
+			"php": "7.4.33"
 		},
 		"sort-packages": true
 	},

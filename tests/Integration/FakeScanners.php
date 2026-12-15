@@ -7,7 +7,7 @@
 
 namespace Cokama\SiteAssistant\Tests\Integration;
 
-use Cokama\SiteAssistant\Core\Finding;
+use Cokama\SiteAssistant\Vendor\Cokama\SiteAssistant\Core\Finding;
 
 final class FakeMalwareScanner {
 	public $calls = 0;

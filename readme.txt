@@ -62,6 +62,10 @@ The requests include the WordPress version, site locale, and plugin slugs and ve
 
 No. It checks and explains. It never changes your site.
 
+= What if I also install Cokama Site Assistant Pro? =
+
+Pro includes the same three checks. While Pro is active, this plugin hides its menu entry and its page points you to Pro. Your reports and settings stay in place, and Pro can import them.
+
 = Does it change my site? =
 
 No. It only writes its own plugin options, log rows and saved reports.

@@ -7,7 +7,7 @@
 
 namespace Cokama\SiteAssistant\Tests\Unit;
 
-use Cokama\SiteAssistant\Core\Redactor;
+use Cokama\SiteAssistant\Vendor\Cokama\SiteAssistant\Core\Redactor;
 
 final class RedactorTest extends UnitTestCase {
 
