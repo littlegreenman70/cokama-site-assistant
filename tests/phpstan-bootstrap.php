@@ -6,7 +6,7 @@
  */
 
 defined( 'ABSPATH' ) || define( 'ABSPATH', __DIR__ . '/wordpress-stub/' );
-define( 'COKAMA_SAI_VERSION', '1.2.21' );
+define( 'COKAMA_SAI_VERSION', '1.2.22' );
 define( 'COKAMA_SAI_FILE', dirname( __DIR__ ) . '/cokama-site-assistant.php' );
 define( 'COKAMA_SAI_DIR', dirname( __DIR__ ) . '/' );
 define( 'COKAMA_SAI_URL', 'https://example.test/wp-content/plugins/cokama-site-assistant/' );

@@ -33,7 +33,7 @@ final class Config {
 			array(
 				'prefix'             => 'cokama_sai',
 				'text_domain'        => 'cokama-site-assistant',
-				'version'            => defined( 'COKAMA_SAI_VERSION' ) ? (string) COKAMA_SAI_VERSION : '1.2.21',
+				'version'            => defined( 'COKAMA_SAI_VERSION' ) ? (string) COKAMA_SAI_VERSION : '1.2.22',
 				'capability'         => self::capability(),
 				'disclaimer_version' => defined( 'COKAMA_SAI_DISCLAIMER_VERSION' ) ? (string) COKAMA_SAI_DISCLAIMER_VERSION : '1',
 			)

@@ -4,7 +4,7 @@ Tags: security, malware, site health, updates, ai
 Requires at least: 7.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.2.21
+Stable tag: 1.2.22
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -87,6 +87,9 @@ Run log rows are kept for 90 days. The last 20 reports per check are kept. No da
 Cokama Site Assistant does not send any data to iWorks Ireland or Cokama. There is no tracking, no account and no remote call except the AI provider you connected and wordpress.org checksum and plugin information requests described under External services. Log rows stay in your own database for 90 days and the last 20 reports per check are stored there until you clear them or uninstall with data removal ticked.
 
 == Changelog ==
+
+= 1.2.22 =
+* Version 1.2.22.
 
 = 1.2.21 =
 

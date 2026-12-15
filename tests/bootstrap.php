@@ -45,7 +45,7 @@ if ( 'integration' !== $cokama_sai_suite && ! function_exists( 'is_wp_error' ) )
 
 if ( 'integration' !== $cokama_sai_suite ) {
 	defined( 'ABSPATH' ) || define( 'ABSPATH', dirname( __DIR__ ) . '/tests/wordpress/wordpress/' );
-	defined( 'COKAMA_SAI_VERSION' ) || define( 'COKAMA_SAI_VERSION', '1.2.21' );
+	defined( 'COKAMA_SAI_VERSION' ) || define( 'COKAMA_SAI_VERSION', '1.2.22' );
 	defined( 'COKAMA_SAI_FILE' ) || define( 'COKAMA_SAI_FILE', dirname( __DIR__ ) . '/cokama-site-assistant.php' );
 	defined( 'COKAMA_SAI_DIR' ) || define( 'COKAMA_SAI_DIR', dirname( __DIR__ ) . '/' );
 	defined( 'COKAMA_SAI_URL' ) || define( 'COKAMA_SAI_URL', 'https://example.test/wp-content/plugins/cokama-site-assistant/' );

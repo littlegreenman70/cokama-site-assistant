@@ -1,6 +1,6 @@
 {
   "name": "cokama-site-assistant",
-  "version": "1.2.21",
+  "version": "1.2.22",
   "private": true,
   "description": "Playwright end-to-end tests for the Cokama Site Assistant WordPress plugin.",
   "scripts": {
