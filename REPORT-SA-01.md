@@ -1,7 +1,7 @@
 # REPORT-SA-01: Cokama Site Assistant (free plugin), v1.2.21
 
 ## Built
-- New free WordPress plugin `cokama-site-assistant`, version 1.2.21, on branch `feature/sa-01-free-plugin`.
+- New free WordPress plugin `cokama-site-assistant`, version 1.2.21, on branch `feature/sa-01-free-plugin`. PR opened: https://github.com/littlegreenman70/cokama-site-assistant/pull/1
 - Decoupled engine in `src/Core/` (checks, AI gateway, report builder, usage meter, log and report storage), with config/i18n passed in so SA-02 can move it to a shared library.
 - Three read-only checks only: Malware check, Security check, Updates report. No chat, no custom jobs, no site writes, no Pro hooks, no Freemius, no Stripe.
 - WordPress 7.0+ core AI Client gateway (`wp_ai_client_prompt()`) with fixed system instruction, JSON schema reply validation, one retry, redaction, 20k per-run trimming, default 300,000-token monthly cap, 90-day log and last 20 reports per prompt.
