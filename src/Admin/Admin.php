@@ -294,7 +294,7 @@ final class Admin {
 			return;
 		}
 		echo '<p class="cokama-sai-upsell" id="cokama-sai-upsell">';
-		echo '<a href="' . esc_url( 'https://cokama.com/tools/cokama-site-assistant/' ) . '" rel="noopener noreferrer">' . esc_html__( 'Chat, SEO, content and more ready-made prompts are in Cokama Site Assistant Pro →', 'cokama-site-assistant' ) . '</a> ';
+		echo '<a href="' . esc_url( 'https://cokama.com/plugins/cokama-site-assistant/' ) . '" rel="noopener noreferrer">' . esc_html__( 'Chat, SEO, content and more ready-made prompts are in Cokama Site Assistant Pro →', 'cokama-site-assistant' ) . '</a> ';
 		echo '<button type="button" class="button-link cokama-sai-dismiss-pro" data-cokama-sai-dismiss-pro="1">' . esc_html__( 'Dismiss', 'cokama-site-assistant' ) . '</button>';
 		echo '</p>';
 	}

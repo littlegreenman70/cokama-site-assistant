@@ -30,7 +30,7 @@ Each finding has a plain explanation and suggested next steps. When an AI provid
 
 Every screen, every Run button and every report shows the disclaimer: **Use at your own peril. AI can be wrong. Check every finding yourself. Keep your own backups.**
 
-Chat, SEO, content and more ready-made prompts are in [Cokama Site Assistant Pro](https://cokama.com/tools/cokama-site-assistant/).
+Chat, SEO, content and more ready-made prompts are in [Cokama Site Assistant Pro](https://cokama.com/plugins/cokama-site-assistant/).
 
 == External services ==
 

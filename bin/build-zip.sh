@@ -82,6 +82,8 @@ if grep -RIlE '\\(Chat|Proposals|Abilities|Seo)\\|PromptExecutor|BatchRunner' "$
 	exit 1
 fi
 
+bash "${ROOT}/bin/strip-dev-files.sh" "${STAGE}"
+
 php "${ROOT}/bin/check-prefixed-namespace.php" "${STAGE}/vendor-prefixed" 'Cokama\SiteAssistant\Vendor' 'Cokama_SiteAssistant_Vendor_' >&2
 
 rm -f "${OUT}"

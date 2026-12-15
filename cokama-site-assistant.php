@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name:       Cokama Site Assistant
- * Plugin URI:        https://cokama.com/tools/cokama-site-assistant/
+ * Plugin URI:        https://cokama.com/plugins/cokama-site-assistant/
  * Description:       Three AI-explained security checks for your site: malware signs, security settings and updates, in plain English. Read-only.
  * Version:           1.2.22
  * Requires at least: 7.0
