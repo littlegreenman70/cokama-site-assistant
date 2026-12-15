@@ -15,7 +15,7 @@
 		"cokama/site-assistant-core": "dev-feature/sa-02-pro"
 	},
 	"require-dev": {
-		"brianhenryie/strauss": "^0.32",
+		"brianhenryie/strauss": "^0.27.4",
 		"wp-coding-standards/wpcs": "^3.1",
 		"dealerdirect/phpcodesniffer-composer-installer": "^1.0",
 		"phpcompatibility/phpcompatibility-wp": "^2.1",
