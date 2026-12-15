@@ -1,0 +1,18 @@
+{
+  "name": "cokama-site-assistant",
+  "version": "1.2.21",
+  "private": true,
+  "description": "Playwright end-to-end tests for the Cokama Site Assistant WordPress plugin.",
+  "scripts": {
+    "test:e2e": "playwright test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/littlegreenman70/cokama-site-assistant.git"
+  },
+  "license": "GPL-2.0-or-later",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0"
+  }
+}
