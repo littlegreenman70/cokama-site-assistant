@@ -7,8 +7,6 @@
 
 namespace Cokama\SiteAssistant\Core\Ai;
 
-use Cokama\SiteAssistant\Core\Config;
-
 /**
  * Uses only the provider connected in Settings > Connectors. No API keys are
  * stored, read, logged or sent by this plugin.
@@ -26,20 +24,6 @@ use Cokama\SiteAssistant\Core\Config;
  *   $result->getModelMetadata()->getName() name the provider and model.
  */
 final class WpAiClientGateway implements AiGateway {
-
-	/**
-	 * Config.
-	 *
-	 * @var Config
-	 */
-	private $config;
-
-	/**
-	 * @param Config $config Config.
-	 */
-	public function __construct( Config $config ) {
-		$this->config = $config;
-	}
 
 	/**
 	 * Whether the core AI Client can generate text with a connected provider.

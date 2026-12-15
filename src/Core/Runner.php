@@ -105,7 +105,7 @@ final class Runner {
 		if ( $smoke_fake ) {
 			return new \Cokama\SiteAssistant\Core\Ai\FakeAiGateway( true );
 		}
-		return new WpAiClientGateway( $this->config );
+		return new WpAiClientGateway();
 	}
 
 	/**
