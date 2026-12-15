@@ -93,7 +93,7 @@ Cokama Site Assistant does not send any data to iWorks Ireland or Cokama. There 
 == Changelog ==
 
 = 1.2.22 =
-* Version 1.2.22.
+* Maintenance release.
 
 = 1.2.21 =
 

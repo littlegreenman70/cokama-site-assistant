@@ -1,0 +1,433 @@
+# Copyright (C) 2026 iWorks Ireland
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Cokama Site Assistant 1.2.22\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cokama-site-"
+"assistant\n"
+"POT-Creation-Date: 2026-12-15T22:53:32+00:00\n"
+"PO-Revision-Date: 2026-12-15T22:53:32+00:00\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: cokama-site-assistant\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. Plugin Name of the plugin
+#: cokama-site-assistant.php src/Admin/Admin.php:75 src/Admin/Admin.php:84
+#: src/Admin/Admin.php:115 src/Plugin.php:73
+msgid "Cokama Site Assistant"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: cokama-site-assistant.php
+msgid "https://cokama.com/tools/cokama-site-assistant/"
+msgstr ""
+
+#. Description of the plugin
+#: cokama-site-assistant.php
+msgid ""
+"Three AI-explained security checks for your site: malware signs, security "
+"settings and updates, in plain English. Read-only."
+msgstr ""
+
+#. Author of the plugin
+#: cokama-site-assistant.php
+msgid "iWorks Ireland"
+msgstr ""
+
+#. Author URI of the plugin
+#: cokama-site-assistant.php
+msgid "https://cokama.com/"
+msgstr ""
+
+#: src/Admin/Admin.php:76 src/Admin/Admin.php:85 src/Admin/Admin.php:180
+msgid "Site Assistant"
+msgstr ""
+
+#: src/Admin/Admin.php:112 src/Admin/Admin.php:163
+msgid "You are not allowed to use the Site Assistant on this site."
+msgstr ""
+
+#: src/Admin/Admin.php:116
+msgid "Cokama Site Assistant Pro is active and includes everything here."
+msgstr ""
+
+#: src/Admin/Admin.php:117
+msgid "Open Site Assistant Pro"
+msgstr ""
+
+#: src/Admin/Admin.php:144
+msgid "Starting…"
+msgstr ""
+
+#: src/Admin/Admin.php:145
+msgid "Finishing…"
+msgstr ""
+
+#: src/Admin/Admin.php:146
+msgid "The check could not finish. Please try again."
+msgstr ""
+
+#. translators: 1: step label, 2: items checked, 3: total items
+#: src/Admin/Admin.php:148
+#, php-format
+msgid "%1$s: %2$d / %3$d"
+msgstr ""
+
+#: src/Admin/Admin.php:149 src/Admin/Admin.php:273
+msgid "Run"
+msgstr ""
+
+#: src/Admin/Admin.php:150
+msgid "Dismissed"
+msgstr ""
+
+#: src/Admin/Admin.php:172
+msgid "Security"
+msgstr ""
+
+#: src/Admin/Admin.php:173
+msgid "Reports"
+msgstr ""
+
+#: src/Admin/Admin.php:174
+msgid "Log"
+msgstr ""
+
+#: src/Admin/Admin.php:175 src/Admin/Admin.php:693
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/Admin.php:182
+msgid ""
+"Three read-only checks, explained in plain English by your own AI provider."
+msgstr ""
+
+#: src/Admin/Admin.php:211
+msgid "Read the full disclaimer"
+msgstr ""
+
+#: src/Admin/Admin.php:223
+msgid "Before you start"
+msgstr ""
+
+#: src/Admin/Admin.php:228
+msgid "I've read this and accept the risk"
+msgstr ""
+
+#: src/Admin/Admin.php:229
+msgid "Accept and continue"
+msgstr ""
+
+#: src/Admin/Admin.php:232
+msgid ""
+"The assistant is paused or switched off, so checks cannot run until it is "
+"turned back on."
+msgstr ""
+
+#: src/Admin/Admin.php:250
+msgid ""
+"The assistant is switched off by COKAMA_SA_DISABLED in wp-config.php. Checks "
+"cannot run."
+msgstr ""
+
+#: src/Admin/Admin.php:252
+msgid ""
+"The assistant is paused. Turn it back on in Settings. Checks cannot run."
+msgstr ""
+
+#: src/Admin/Admin.php:297
+msgid ""
+"Chat, SEO, content and more ready-made prompts are in Cokama Site Assistant "
+"Pro →"
+msgstr ""
+
+#: src/Admin/Admin.php:298
+msgid "Dismiss"
+msgstr ""
+
+#: src/Admin/Admin.php:310
+msgid "Last run: never"
+msgstr ""
+
+#. translators: 1: date, 2: urgent count, 3: other count
+#: src/Admin/Admin.php:319
+#, php-format
+msgid "Last run: %1$s, %2$d urgent, %3$d to look at"
+msgstr ""
+
+#: src/Admin/Admin.php:357
+msgid "Open Settings > Connectors"
+msgstr ""
+
+#: src/Admin/Admin.php:361
+msgid "Summary"
+msgstr ""
+
+#: src/Admin/Admin.php:364
+msgid "Urgent"
+msgstr ""
+
+#: src/Admin/Admin.php:365
+msgid "High"
+msgstr ""
+
+#: src/Admin/Admin.php:366
+msgid "Medium"
+msgstr ""
+
+#: src/Admin/Admin.php:367
+msgid "Low"
+msgstr ""
+
+#: src/Admin/Admin.php:368
+msgid "Information"
+msgstr ""
+
+#: src/Admin/Admin.php:393 src/Admin/Admin.php:500 src/Admin/Admin.php:581
+msgid "Print"
+msgstr ""
+
+#: src/Admin/Admin.php:396
+msgid "Run again"
+msgstr ""
+
+#: src/Admin/Admin.php:434
+msgid "What to do"
+msgstr ""
+
+#: src/Admin/Admin.php:435
+msgid "Technical details"
+msgstr ""
+
+#: src/Admin/Admin.php:453
+msgid "Overall: urgent"
+msgstr ""
+
+#: src/Admin/Admin.php:455
+msgid "Overall: needs attention"
+msgstr ""
+
+#: src/Admin/Admin.php:457
+msgid "Overall: good"
+msgstr ""
+
+#: src/Admin/Admin.php:489
+msgid "That report could not be found."
+msgstr ""
+
+#. translators: %s: report title
+#: src/Admin/Admin.php:495
+#, php-format
+msgid "%s report"
+msgstr ""
+
+#: src/Admin/Admin.php:521
+msgid "Filter reports by check"
+msgstr ""
+
+#: src/Admin/Admin.php:522
+msgid "All"
+msgstr ""
+
+#: src/Admin/Admin.php:544
+msgid "No reports yet. Run a check on the Security tab."
+msgstr ""
+
+#: src/Admin/Admin.php:548
+msgid "Date"
+msgstr ""
+
+#: src/Admin/Admin.php:549 src/Admin/Admin.php:604
+msgid "Check"
+msgstr ""
+
+#: src/Admin/Admin.php:550
+msgid "Overall"
+msgstr ""
+
+#: src/Admin/Admin.php:551 src/Admin/Admin.php:606
+msgid "Findings"
+msgstr ""
+
+#: src/Admin/Admin.php:552
+msgid "AI"
+msgstr ""
+
+#: src/Admin/Admin.php:553
+msgid "Actions"
+msgstr ""
+
+#: src/Admin/Admin.php:580
+msgid "AI explanation included"
+msgstr ""
+
+#: src/Admin/Admin.php:580
+msgid "Built-in text only"
+msgstr ""
+
+#: src/Admin/Admin.php:581
+msgid "View"
+msgstr ""
+
+#: src/Admin/Admin.php:597
+msgid ""
+"Runs are kept for 90 days. Log rows cannot be edited or deleted individually."
+msgstr ""
+
+#: src/Admin/Admin.php:599
+msgid "No runs logged yet."
+msgstr ""
+
+#: src/Admin/Admin.php:603
+msgid "Time (UTC)"
+msgstr ""
+
+#: src/Admin/Admin.php:605
+msgid "Status"
+msgstr ""
+
+#: src/Admin/Admin.php:607
+msgid "Tokens"
+msgstr ""
+
+#: src/Admin/Admin.php:608
+msgid "Provider / model"
+msgstr ""
+
+#: src/Admin/Admin.php:612
+msgid "estimated"
+msgstr ""
+
+#: src/Admin/Admin.php:637
+msgid "Previous"
+msgstr ""
+
+#. translators: 1: page, 2: total pages
+#: src/Admin/Admin.php:639
+#, php-format
+msgid "Page %1$d of %2$d"
+msgstr ""
+
+#: src/Admin/Admin.php:652
+msgid "Next"
+msgstr ""
+
+#: src/Admin/Admin.php:673
+msgid "AI provider"
+msgstr ""
+
+#: src/Admin/Admin.php:675
+msgid "No AI provider connected."
+msgstr ""
+
+#: src/Admin/Admin.php:675
+msgid "Connect a provider in Settings > Connectors"
+msgstr ""
+
+#: src/Admin/Admin.php:675
+msgid "The checks still run without AI, using the built-in explanations."
+msgstr ""
+
+#. translators: %s: provider names
+#: src/Admin/Admin.php:677
+#, php-format
+msgid "Connected: %s"
+msgstr ""
+
+#. translators: %s: provider names
+#: src/Admin/Admin.php:677
+msgid "Manage connectors"
+msgstr ""
+
+#: src/Admin/Admin.php:680
+msgid "Usage this month"
+msgstr ""
+
+#. translators: 1: used tokens, 2: cap tokens
+#: src/Admin/Admin.php:682
+#, php-format
+msgid "%1$s of %2$s tokens used"
+msgstr ""
+
+#. translators: 1: calls, 2: input tokens, 3: output tokens
+#: src/Admin/Admin.php:684
+#, php-format
+msgid "%1$d AI calls: %2$s input tokens, %3$s output tokens."
+msgstr ""
+
+#. translators: %s: estimated cost
+#: src/Admin/Admin.php:686
+#, php-format
+msgid ""
+"Estimated cost this month: %s (in the currency of the prices you entered)."
+msgstr ""
+
+#: src/Admin/Admin.php:690
+msgid ""
+"The monthly cap has been reached. AI explanations are paused until the 1st "
+"of next month or until you raise the cap."
+msgstr ""
+
+#: src/Admin/Admin.php:697
+msgid "Monthly token cap"
+msgstr ""
+
+#: src/Admin/Admin.php:699
+msgid ""
+"When reached, AI explanations stop until next month. The checks still run."
+msgstr ""
+
+#: src/Admin/Admin.php:700
+msgid "Price per 1M input tokens (optional)"
+msgstr ""
+
+#: src/Admin/Admin.php:702
+msgid "Price per 1M output tokens (optional)"
+msgstr ""
+
+#: src/Admin/Admin.php:704
+msgid ""
+"Remove all data on uninstall (options, log, reports and disclaimer "
+"acceptances)"
+msgstr ""
+
+#: src/Admin/Admin.php:705
+msgid "Save settings"
+msgstr ""
+
+#: src/Admin/Admin.php:708 src/Admin/Admin.php:715
+msgid "Pause assistant"
+msgstr ""
+
+#: src/Admin/Admin.php:709
+msgid ""
+"Pausing stops every check and AI call until you resume. You can also add "
+"define( 'COKAMA_SA_DISABLED', true ); to wp-config.php."
+msgstr ""
+
+#: src/Admin/Admin.php:715
+msgid "Resume assistant"
+msgstr ""
+
+#: src/Admin/Admin.php:718
+msgid "Full disclaimer"
+msgstr ""
+
+#: src/Admin/Admin.php:730 src/Admin/Admin.php:754 src/Admin/Admin.php:774
+#: src/Admin/Admin.php:856
+msgid "You are not allowed to do that."
+msgstr ""
+
+#: src/Plugin.php:77
+msgid "Three AI-explained security checks for your site."
+msgstr ""
+
+#: src/Plugin.php:78
+msgid "Read-only checks for malware signs, security settings and updates."
+msgstr ""
