@@ -55,6 +55,7 @@
 	"scripts": {
 		"prefix-namespaces": [
 			"@php vendor/bin/strauss",
+			"@php bin/prefix-composer-loader.php vendor-prefixed Cokama_SiteAssistant_Vendor_",
 			"@php bin/copy-core-assets.php vendor-prefixed"
 		],
 		"post-install-cmd": [
