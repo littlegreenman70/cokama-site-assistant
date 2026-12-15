@@ -175,7 +175,9 @@ final class AdminGuardsTest extends UnitTestCase {
 		);
 		$ref    = new \ReflectionClass( Admin::class );
 		$method = $ref->getMethod( 'render_upsell' );
-		$method->setAccessible( true );
+		if ( PHP_VERSION_ID < 80100 ) {
+			$method->setAccessible( true );
+		}
 		ob_start();
 		$method->invoke( $this->admin );
 		$html = (string) ob_get_clean();
@@ -185,13 +187,15 @@ final class AdminGuardsTest extends UnitTestCase {
 	public function test_disclaimer_banner_always_contains_short_and_full_text() {
 		$ref    = new \ReflectionClass( Admin::class );
 		$method = $ref->getMethod( 'render_disclaimer_banner' );
-		$method->setAccessible( true );
+		if ( PHP_VERSION_ID < 80100 ) {
+			$method->setAccessible( true );
+		}
 		ob_start();
 		$method->invoke( $this->admin );
 		$html = (string) ob_get_clean();
 		$this->assertStringContainsString( 'Use at your own peril', $html );
 		$this->assertStringContainsString( 'at your own risk', $html );
-		$source = (string) file_get_contents( dirname( __DIR__, 2 ) . '/src/Core/Disclaimer.php' );
+		$source = (string) file_get_contents( dirname( __DIR__, 2 ) . '/vendor-prefixed/cokama/site-assistant-core/src/Disclaimer.php' );
 		$this->assertStringNotContainsString( 'apply_filters', $source );
 		$this->assertStringNotContainsString( 'get_option', $source );
 	}
