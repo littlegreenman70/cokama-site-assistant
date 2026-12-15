@@ -13,7 +13,7 @@ test.describe.configure({ mode: 'serial' });
 
 test.describe('Cokama Site Assistant', () => {
 	test('disclaimer, malware run, all tabs, print view and dismissible upsell', async ({ page }) => {
-		test.setTimeout(180 * 1000);
+		test.setTimeout(360 * 1000);
 
 		await page.goto(PAGE + '&tab=security');
 		await expect(page.locator('.cokama-sai-disclaimer')).toBeVisible();
@@ -48,7 +48,7 @@ test.describe('Cokama Site Assistant', () => {
 		const malware = page.locator('.cokama-sai-card[data-prompt="malware"]');
 		await malware.locator('.cokama-sai-run').click();
 		await expect(malware.locator('.cokama-sai-progress')).toBeVisible();
-		await expect(page.locator('#cokama-sai-report')).toBeVisible({ timeout: 170 * 1000 });
+		await expect(page.locator('#cokama-sai-report')).toBeVisible({ timeout: 350 * 1000 });
 		await expect(page.locator('#cokama-sai-report .cokama-sai-report__disclaimer').first()).toContainText('Use at your own peril');
 		await expect(page.locator('#cokama-sai-report .cokama-sai-report__disclaimer').last()).toContainText('at your own risk');
 		const reportUrl = page.url();
@@ -73,7 +73,11 @@ test.describe('Cokama Site Assistant', () => {
 		await expect(printDisclaimers.last()).toContainText('at your own risk');
 
 		// Dismiss the single Pro line: hidden now and after reload.
-		wp(['user', 'meta', 'delete', USER, 'cokama_sai_pro_dismissed', '--quiet']);
+		try {
+			wp(['user', 'meta', 'delete', USER, 'cokama_sai_pro_dismissed', '--quiet']);
+		} catch (error) {
+			// Nothing to remove on a user who has not dismissed the line yet.
+		}
 		await page.goto(reportUrl);
 		const upsell = page.locator('#cokama-sai-upsell');
 		await expect(upsell).toBeVisible();

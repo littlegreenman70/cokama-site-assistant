@@ -779,16 +779,14 @@ final class Admin {
 			);
 		}
 		if ( ! empty( $result['done'] ) && isset( $result['report']['id'] ) ) {
-			$result['viewUrl'] = wp_nonce_url(
-				add_query_arg(
-					array(
-						'page'   => COKAMA_SAI_SLUG,
-						'tab'    => 'security',
-						'report' => (int) $result['report']['id'],
-					),
-					admin_url( 'admin.php' )
+			$result['viewUrl'] = add_query_arg(
+				array(
+					'page'     => COKAMA_SAI_SLUG,
+					'tab'      => 'security',
+					'report'   => (int) $result['report']['id'],
+					'_wpnonce' => wp_create_nonce( 'cokama_sai_tab' ),
 				),
-				'cokama_sai_tab'
+				admin_url( 'admin.php' )
 			);
 		}
 		wp_send_json_success( $result );
